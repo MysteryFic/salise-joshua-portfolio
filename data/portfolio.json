@@ -1,0 +1,124 @@
+{
+  "personalInfo": {
+    "fullName": "Joshua Salise",
+    "role": "Information Technology Student",
+    "tagline": "Making practical software and learning how it works underneath.",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Joshua Salise in a black tuxedo and bow tie, photographed against a dark studio background with a soft rim light."
+  },
+  "about": {
+    "title": "Hey, I'm Joshua.",
+    "intro": [
+      "I'm a BSIT student and developer who enjoys making practical software and learning what goes on beneath the surface of the systems I use.",
+      "I'm most drawn to backend work, APIs, databases, and web applications. I also bring a creative side from video editing, graphic design, motion design, and visual storytelling, and I like combining the two in my projects."
+    ],
+    "interests": [
+      "Building backends and APIs",
+      "Designing databases",
+      "Creating web applications",
+      "Editing video and making motion graphics",
+      "Visual and graphic design"
+    ],
+    "goals": [
+      "Develop into a backend developer whose systems are stable and thoroughly documented.",
+      "Continue using my editing and design background when I build and showcase projects."
+    ]
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Backend Development",
+        "APIs",
+        "Database Design"
+      ]
+    },
+    {
+      "category": "Creative",
+      "items": [
+        "Video Editing",
+        "Motion Design",
+        "Graphic Design"
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "items": [
+        "Visual Storytelling",
+        "Creative Problem Solving",
+        "Documentation"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2024 – Present",
+      "description": "Currently in my third year of the BSIT program, with coursework in web development, databases, and application development."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Inventory Tracker",
+      "category": "Development",
+      "description": "A browser-based inventory tracker for adding, editing, deleting, and searching items, with low-stock flags and stock totals. Data is saved in the browser with localStorage.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Inventory Tracker app showing stock summary cards, item form, search filters, and inventory table.",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "localStorage"
+      ],
+      "link": "https://mysteryfic.github.io/inventory-tracker/",
+      "linkText": "Open the live app"
+    },
+    {
+      "title": "MAS-AMICUS CSU Chapter flies program",
+      "category": "Video",
+      "description": "A video for the MAS-AMICUS CSU Chapter program, built around the theme: a faith that shines, a heart that serves, and a life that reflects Christ. Edited in CapCut.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Candles arranged along the floor for the MAS-AMICUS CSU Chapter program.",
+      "technologies": [
+        "CapCut",
+        "Video Editing"
+      ],
+      "link": "https://www.facebook.com/share/v/19sZGMdFzN/",
+      "linkText": "Watch on Facebook"
+    },
+    {
+      "title": "Budjong Chorale Ensemble Auditions",
+      "category": "Design",
+      "description": "A promotional design inviting new members to join the Budjong Chorale Ensemble, the family chorale of the university. Designed in Canva.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Budjong Chorale Ensemble auditions banner with the ensemble logo and audition title.",
+      "technologies": [
+        "Canva",
+        "Graphic Design"
+      ],
+      "link": "https://www.facebook.com/share/p/1CV5BHZeuf/",
+      "linkText": "View on Facebook"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MysteryFic"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/josh.salise.143/"
+    }
+  ]
+}

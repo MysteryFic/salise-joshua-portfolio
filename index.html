@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio website.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" id="site-brand" href="#home">Portfolio</a>
+      <div class="actions">
+        <button class="btn-ghost" id="theme-toggle" type="button">Light mode</button>
+        <button class="btn-ghost menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div id="status" class="status" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <p id="status-text">Loading portfolio…</p>
+    </div>
+    <noscript><p class="status">This portfolio needs JavaScript to load its content.</p></noscript>
+  </div>
+
+  <main id="content" hidden>
+    <section id="home" class="hero wrap" aria-labelledby="hero-name">
+      <div class="hero-text">
+        <p class="welcome-chip"><span aria-hidden="true"></span>Welcome to my portfolio!</p>
+        <p id="hero-role" class="role"></p>
+        <h1 id="hero-name"><span class="hero-intro">Hi, I'm</span><span id="hero-name-value" class="hero-name-highlight"></span></h1>
+        <p id="hero-tagline" class="lead"></p>
+        <div class="hero-actions">
+          <a id="hero-cta" class="btn" href="#projects"></a>
+          <a class="btn-secondary" href="#contact">Say hello</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img id="hero-img" alt="" width="720" height="960">
+        <figcaption id="portrait-tag" class="portrait-tag"></figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="wrap" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="about-grid">
+        <div id="about-intro" class="prose"></div>
+        <div class="lists">
+          <section aria-labelledby="interests-title">
+            <h3 id="interests-title">Interests</h3>
+            <ul id="interests-list" class="plain"></ul>
+          </section>
+          <section aria-labelledby="goals-title">
+            <h3 id="goals-title">Goals</h3>
+            <ul id="goals-list" class="plain"></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div id="skills-grid" class="skills-grid"></div>
+    </section>
+
+    <section id="projects" class="wrap" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div id="project-filters" class="filters" role="group" aria-label="Filter projects by category"></div>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <section id="education" class="wrap" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div id="education-list" class="edu-list"></div>
+    </section>
+
+    <section id="contact" class="wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <ul id="contact-list" class="contact-list plain"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p id="footer-text"></p></div>
+  </footer>
+  <button id="to-top" class="to-top" type="button" aria-label="Back to top" hidden>Top</button>
+</body>
+</html>
