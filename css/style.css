@@ -198,9 +198,10 @@ main>section:not(.hero)>*:not(h2){grid-column:2}
   .portrait{width:min(100%,440px)}
   .portrait::before{inset:8% -5% -3%}
   .hero-text,.hero-details{text-align:center}
-  .bar{gap:.5rem;padding-inline:.75rem}
-  .actions{gap:.35rem}
-  .actions .btn-ghost{padding:.3rem .45rem;font-size:.75rem}
+  .bar{flex-wrap:wrap;gap:.5rem;padding-inline:.75rem}
+  .brand,.actions{flex-shrink:0}
+  .actions{max-width:100%;flex-wrap:wrap;justify-content:flex-end;gap:.35rem}
+  .actions .btn-ghost{flex-shrink:0;padding:.3rem .45rem;font-size:.75rem}
   #hero-name{width:100%;min-width:0;align-items:center;font-size:clamp(2rem,8vw,2.8rem)}
   #hero-name .hero-name-highlight{display:block;width:100%;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
   #hero-tagline{max-width:18ch;margin-inline:auto}
