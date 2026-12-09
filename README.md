@@ -42,10 +42,4 @@ Salise_Joshua_AIBR1/
 ```
 
 ## Screenshots
-The images folder also contains the transparent portrait and projects 4–6.
-
-### Desktop view
-![Desktop screenshot of the deployed portfolio](screenshots/desktop.png)
-
-### Mobile view
-![Mobile screenshot of the portfolio](screenshots/mobile.png)
+Add your desktop and mobile screenshots of the deployed site here.
