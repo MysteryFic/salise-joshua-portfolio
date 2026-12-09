@@ -49,7 +49,7 @@ function showError(err) {
 async function loadPortfolio() {
   showLoading();
   try {
-    const response = await fetch(DATA_URL);
+    const response = await fetch(`${DATA_URL}?v=${Date.now()}`, { cache: 'no-store' });
     if (!response.ok) {
       throw new Error(`The data file returned status ${response.status}.`);
     }
@@ -72,9 +72,7 @@ function renderAll(data) {
   $('#site-brand').textContent = p.fullName.split(/\s+/)[0];
 
   $('#hero-role').textContent = p.role;
-  const firstName = p.fullName.split(/\s+/)[0];
   $('#hero-name-value').textContent = p.fullName;
-  $('#portrait-tag').textContent = firstName;
   $('#hero-tagline').textContent = p.tagline;
   const cta = $('#hero-cta');
   cta.textContent = p.ctaText;
@@ -107,7 +105,11 @@ function renderAll(data) {
   ));
 
   const contacts = [];
-  if (p.email) contacts.push(makeLink(p.email, `mailto:${p.email}`));
+  if (p.email) {
+    const emailLink = makeLink('Email', `https://mail.google.com/mail/?view=cm&to=${encodeURIComponent(p.email)}`, 'email-link');
+    emailLink.prepend(make('span', { cls: 'email-icon', text: '✉', attrs: { 'aria-hidden': 'true' } }));
+    contacts.push(emailLink);
+  }
   socialLinks.forEach((s) => contacts.push(makeLink(s.label, s.url)));
   $('#contact-list').replaceChildren(...(contacts.length
     ? contacts.map((a) => make('li', {}, [a]))
@@ -119,17 +121,21 @@ function renderAll(data) {
 function renderProjects(projects) {
   const grid = $('#projects-grid');
   grid.replaceChildren(...projects.map((proj) => {
-    const img = make('img', { attrs: { src: proj.image, alt: proj.imageAlt || proj.title, width: '800', height: '500', loading: 'lazy' } });
-    const card = make('article', { attrs: { 'data-category': proj.category || '' } }, [
-      img,
-      make('div', { cls: 'card-body' }, [
-        make('h3', { text: proj.title }),
-        make('p', { text: proj.description }),
-        make('ul', { cls: 'tags' }, proj.technologies.map((t) => make('li', { text: t }))),
-        makeLink(proj.linkText || 'View project', proj.link)
-      ])
-    ]);
-    return card;
+    const children = [];
+    if (proj.image) {
+      children.push(make('img', { attrs: { src: proj.image, alt: proj.imageAlt || proj.title, width: '800', height: '500', loading: 'lazy' } }));
+    }
+
+    const body = [
+      make('p', { cls: 'project-meta', text: proj.category || 'Project' }),
+      make('h3', { text: proj.title }),
+      make('p', { text: proj.description }),
+      make('ul', { cls: 'tags' }, proj.technologies.map((t) => make('li', { text: t })))
+    ];
+    if (proj.link) body.push(makeLink(proj.linkText || 'View project', proj.link));
+    children.push(make('div', { cls: 'card-body' }, body));
+
+    return make('article', { attrs: { 'data-category': proj.category || '' } }, children);
   }));
   buildFilters(projects);
 }

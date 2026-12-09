@@ -1,12 +1,13 @@
-{
+﻿{
   "personalInfo": {
     "fullName": "Joshua Salise",
+    "email": "joshuasalise143@gmail.com",
     "role": "Information Technology Student",
     "tagline": "Making practical software and learning how it works underneath.",
     "ctaText": "View my projects",
     "ctaLink": "#projects",
-    "profileImage": "images/profile.jpg",
-    "profileImageAlt": "Joshua Salise in a black tuxedo and bow tie, photographed against a dark studio background with a soft rim light."
+    "profileImage": "images/profile-joshua-cutout.png",
+    "profileImageAlt": "Portrait of Joshua Salise in a blue traditional shirt."
   },
   "about": {
     "title": "Hey, I'm Joshua.",
@@ -64,7 +65,7 @@
     {
       "institution": "Caraga State University",
       "program": "Bachelor of Science in Information Technology",
-      "years": "2024 – Present",
+      "years": "2024 - Present",
       "description": "Currently in my third year of the BSIT program, with coursework in web development, databases, and application development."
     }
   ],
@@ -109,6 +110,43 @@
       ],
       "link": "https://www.facebook.com/share/p/1CV5BHZeuf/",
       "linkText": "View on Facebook"
+    },
+    {
+      "title": "Class 2026 MAS-AMiCUS",
+      "category": "Video",
+      "description": "MAS-AMiCUS conducted a NEMM-wide Baccalaureate Service for the graduating Class of 2026.",
+      "image": "images/project5.png",
+      "imageAlt": "Black title card reading Auxilium, Class 2026, MAS-AMICUS.",
+      "technologies": [
+        "CapCut"
+      ],
+      "link": "https://www.facebook.com/share/v/1AHdT33Gvp/",
+      "linkText": "Watch on Facebook"
+    },
+    {
+      "title": "MAS-AMiCUS Baccalaureate and Tribute to Parents",
+      "category": "Design",
+      "description": "Design for the MAS-AMiCUS Baccalaureate and Tribute to Parents, created in Canva.",
+      "image": "images/project6.png",
+      "imageAlt": "Black and gold event poster for the Baccalaureate and Tribute to Parents, Class of 2026.",
+      "technologies": [
+        "Canva"
+      ],
+      "link": "https://www.facebook.com/share/1KoFFyFBdM/",
+      "linkText": "View on Facebook"
+    },
+    {
+      "title": "Basic Calculator",
+      "category": "Development",
+      "description": "A basic calculator that calculates numbers.",
+      "image": "images/project4.png",
+      "imageAlt": "Basic calculator interface with a display and buttons for digits, decimals, clear, and arithmetic operations.",
+      "technologies": [
+        "HTML",
+        "CSS"
+      ],
+      "link": "https://github.com/MysteryFic/Calculator",
+      "linkText": "View on GitHub"
     }
   ],
   "socialLinks": [

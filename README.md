@@ -25,13 +25,27 @@ HTML5, CSS3 (Flexbox and Grid), vanilla JavaScript, static JSON, GitHub Pages.
 
 ## Folder structure
 ```
-index.html
-README.md
-data/portfolio.json
-css/style.css
-js/script.js
-images/ (profile.jpg, project1.jpg, project2.jpg, project3.jpg)
+Salise_Joshua_AIBR1/
+├── index.html
+├── README.md
+├── data/
+│   └── portfolio.json
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── images/
+    ├── profile.jpg
+    ├── project1.jpg
+    ├── project2.jpg
+    └── project3.jpg
 ```
 
 ## Screenshots
-Add desktop and mobile screenshots of the deployed site here.
+The images folder also contains the transparent portrait and projects 4–6.
+
+### Desktop view
+![Desktop screenshot of the deployed portfolio](screenshots/desktop.png)
+
+### Mobile view
+![Mobile screenshot of the portfolio](screenshots/mobile.png)
