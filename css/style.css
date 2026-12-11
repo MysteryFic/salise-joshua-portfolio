@@ -310,3 +310,44 @@ html[data-theme="light"] body{
   background-attachment:fixed;
   background-repeat:no-repeat;
 }
+
+/* Light-theme overrides for dark-layout artwork */
+html[data-theme="light"] .role,
+html[data-theme="light"] .hero-intro{
+  color:var(--accent);
+}
+html[data-theme="light"] .hero-name-highlight,
+html[data-theme="light"] #hero-tagline{
+  color:var(--text);
+}
+html[data-theme="light"] .hero-actions .btn{
+  color:var(--muted);
+}
+html[data-theme="light"] .hero-actions .btn:hover{
+  color:var(--text);
+}
+html[data-theme="light"] .portrait::before{
+  background:radial-gradient(ellipse at 50% 58%,rgba(112,87,200,.22),rgba(112,87,200,.08) 45%,transparent 72%);
+}
+html[data-theme="light"] #projects .filters button{
+  border-color:var(--line);
+  color:var(--muted);
+  background:var(--surface);
+}
+html[data-theme="light"] #projects .projects-grid article{
+  background:var(--surface);
+  border-color:var(--line);
+  box-shadow:0 14px 34px rgba(33,27,44,.08);
+}
+html[data-theme="light"] #projects .projects-grid h3{
+  color:var(--text);
+}
+html[data-theme="light"] #projects .project-meta,
+html[data-theme="light"] #projects .card-body>p:not(.project-meta),
+html[data-theme="light"] #projects .tags li{
+  color:var(--muted);
+}
+html[data-theme="light"] #projects .tags li{
+  border-color:var(--line);
+  background:color-mix(in srgb,var(--surface) 92%,var(--accent));
+}
